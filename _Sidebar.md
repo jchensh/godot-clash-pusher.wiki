@@ -1,4 +1,4 @@
-**[Home](Home)** · [仓库](https://github.com/jchensh/godot-clash-pusher)
+**[Home](Home)** · [仓库](https://github.com/jchensh/godot-clash-pusher) · [🎮 试玩](https://tower-push-godot.web.app)
 
 ---
 
@@ -7,6 +7,7 @@
 - [[2-玩法详解]]
 - [[3-技术架构]]
 - [[4-开发路线]]
+- [[10-全3D表现迁移]]
 
 **📊 进度历史**
 - [[5-当前进度]]
@@ -17,13 +18,11 @@
 - [[6-开发纪律]]
 - [[7-多Agent协作]]
 - [[附录-环境配置]]
+- [[附录-正式服与部署]]
 
 **📚 历史**
 - [[历史-V1]] · [[历史-V2]] · [[历史-V3]]
 
-**🎨 设计**
+**🎨 设计（存档）**
 - [[附录-美术圣经]]
 - [[附录-S7-UI-设计稿]]
-
----
-⏰ 快照 2026-06-27 · 以 [repo](https://github.com/jchensh/godot-clash-pusher) 为准

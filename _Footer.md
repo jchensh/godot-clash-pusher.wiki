@@ -1,1 +1,1 @@
-> 本 wiki 是仓库文档的一次性镜像(快照 2026-06-27)。最新内容请见 [仓库](https://github.com/jchensh/godot-clash-pusher) 内的 `README.md` / `PLAN_*.md` / `HISTORY.md` / `docs/*`。
+> 本 wiki 是仓库文档的人读版镜像（更新于 2026-10-31）。最新内容以 [仓库](https://github.com/jchensh/godot-clash-pusher) 内的 `README.md` / `PLAN_*.md` / `HISTORY.md` / `docs/*` 为准。试玩：[https://tower-push-godot.web.app](https://tower-push-godot.web.app)

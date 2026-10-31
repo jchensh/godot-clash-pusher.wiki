@@ -1,6 +1,8 @@
 # 附录:V5-S7 UI 设计稿
 
-> [⬆ Home](Home) · 源:[repo/docs/DESIGN_V5_S7_UI.md](https://github.com/jchensh/godot-clash-pusher/blob/develop/docs/DESIGN_V5_S7_UI.md)
+> 🗄 **历史存档**：本页是 V5-S7 设计稿，界面配色与组件已改为「天空牧场」设计系统（仓库 `docs/design/UI_DESIGN_SYSTEM.md`）。
+
+> [⬆ Home](Home) · 源:[repo/docs/DESIGN_V5_S7_UI.md](https://github.com/jchensh/godot-clash-pusher/blob/master/docs/DESIGN_V5_S7_UI.md)
 >
 > KAN-58 闯关养成 UI 整合设计稿。**S7 已施工完成**(a~e,KAN-58 Done)。本页是设计稿概览,完整像素布局 / view→logic 绑定速查 / i18n 串表见 repo 原文。
 

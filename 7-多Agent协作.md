@@ -8,10 +8,9 @@
 
 | Agent | 模型 | 角色 |
 |---|---|---|
-| **Claude Code** | Opus 4.8 | 主力 agent(逻辑层 / 服务端 / 规划文档) |
-| **Codex** | GPT 5.5 | 客户端 / 配置 / 测试 |
-| **Antigravity** | Gemini 3.5 Flash | 安卓打包(`release` 分支)等 |
-| **ZCode** | GLM 5.2 | 文档 / 辅助开发 |
+| **Claude Code** | Claude（Opus） | 主力 agent（逻辑层 / 3D 表现 / 服务端 / 规划文档） |
+| **Codex** | GPT | 客户端 / 配置 / 测试 |
+| **Antigravity** | Gemini | `release` 分支发布与安卓打包 |
 
 > ⚠️ 这**不是**多 agent 自动协作系统——各 agent 之间没有自动调度或互联,所有工作分配、任务拆分、推进节奏都由**开发者人工主导**;agent 只是执行者,按「一步一确认」纪律逐步交付。每个 agent 读同一套 `AGENTS.md` / `CLAUDE.md` 操作手册保持口径一致(分别给不同 agent 看的对等副本,内容除标题外完全相同)。
 
@@ -61,6 +60,13 @@
 ### 前提:Atlas MCP 连接器
 
 **Claude Code 与 Codex 都必须装 Atlas(Atlassian)MCP 连接器**;没连上就停下提示用户装,**不要静默跳过 Jira 维护**。安装/注册/连通性检查见 [[附录-环境配置]]。
+
+---
+
+## 3D 资产管线
+
+- 3D 模型由 agent 通过 **Blender 后台脚本程序化生成**（`tools/blender/`，可重跑），导出 GLB 进 `assets/models/`；画风统一为卡通描边 + 色阶光。
+- 需要看画面的（风格、动作、特效、构图）由 agent 写好可执行的验收用例，**真人在编辑器里验收**。详见 [[10-全3D表现迁移]]。
 
 ---
 
